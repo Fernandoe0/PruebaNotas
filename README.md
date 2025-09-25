@@ -64,19 +64,19 @@ Esta aplicación permite \*\*gestionar notas personales\*\* usando \*\*Jetpack C
 
 \### Pantalla inicial (sin notas)
 
-!\[pantalla vacía](docs/Inicio.png)
+!\[pantalla vacía](docs/Inicio.jpeg)
 
 
 
 \### Agregando notas
 
-!\[pantalla con notas](docs/Agregar.png)
+!\[pantalla con notas](docs/Agregar.jpeg)
 
 
 
 \### Eliminando notas
 
-!\[pantalla eliminar](docs/Eliminar.png)
+!\[pantalla eliminar](docs/Eliminar.jpeg)
 
 
 
